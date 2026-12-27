@@ -2,51 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ULTIMATE FOOTBALL 27</title>
 <style>
 body {
- margin:0;
- background:#061329;
- color:white;
- font-family:Arial;
- text-align:center;
+  margin: 0;
+  background: #061329;
+  color: white;
+  font-family: Arial;
+  text-align: center;
 }
 header {
- padding:25px;
- background:linear-gradient(90deg,#063c75,#00a878);
- font-size:27px;
- font-weight:bold;
-}
-.stadium {
- margin:20px;
- padding:50px 10px;
- background:linear-gradient(#143d64,#087d53);
- border:3px solid #42e6ae;
- border-radius:15px;
+  padding: 22px;
+  background: linear-gradient(90deg,#063c75,#00a878);
+  font-size: 24px;
+  font-weight: bold;
 }
 button {
- background:#00d99b;
- border:0;
- border-radius:12px;
- padding:16px;
- margin:8px;
- font-size:17px;
- font-weight:bold;
+  background: #00d99b;
+  border: 0;
+  border-radius: 10px;
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#match {
+  display: none;
+  padding: 15px;
+}
+.pitch {
+  background: #087d43;
+  border: 3px solid white;
+  border-radius: 12px;
+  height: 330px;
+  margin: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
 }
 </style>
 </head>
 <body>
+
 <header>⚽ ULTIMATE FOOTBALL 27</header>
-<div class="stadium">
-<h1>🏆 FOOTBALL ARENA</h1>
-<h2>WELCOME TO YOUR TEAM</h2>
-<p> DREAM • PLAY • WIN </p>
+
+<div id="home">
+  <h1>🏆 FOOTBALL ARENA</h1>
+  <h2>WELCOME TO YOUR TEAM</h2>
+  <p>DREAM • PLAY • WIN</p>
+  <button onclick="startMatch()">PLAY MATCH</button>
+  <br>
+  <button onclick="alert('MY TEAM - Coming Soon!')">MY TEAM</button>
+  <button onclick="alert('PLAYERS - Coming Soon!')">PLAYERS</button>
+  <button onclick="alert('UPGRADE - Coming Soon!')">UPGRADE</button>
+  <button onclick="alert('STORE - Coming Soon!')">STORE</button>
 </div>
-<button>PLAY MATCH</button>
-<button>MY TEAM</button>
-<button>PLAYERS</button>
-<button>UPGRADE</button>
-<button>STORE</button>
-</body>
-</html>
+
+<div id="match">
